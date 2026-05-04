@@ -1,0 +1,762 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		23BFBB6E2CBD9B5500F4C58D /* Periphery */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 23BFBB712CBD9B5500F4C58D /* Build configuration list for PBXAggregateTarget "Periphery" */;
+			buildPhases = (
+				23BFBB722CBD9B8700F4C58D /* Periphery */,
+			);
+			dependencies = (
+			);
+			name = Periphery;
+			packageProductDependencies = (
+			);
+			productName = Periphery;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		230DF0662CAB3507007F5961 /* RogerVoiceFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 230DF0652CAB3507007F5961 /* RogerVoiceFoundation */; };
+		233A77F12CBE9F0C00630718 /* .swiftformat in Resources */ = {isa = PBXBuildFile; fileRef = 233A77F02CBE9F0C00630718 /* .swiftformat */; };
+		23BFBB762CBDBB9200F4C58D /* .periphery.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 23BFBB742CBDBB9200F4C58D /* .periphery.yaml */; };
+		23BFBB772CBDBB9200F4C58D /* .swiftlint.yml in Resources */ = {isa = PBXBuildFile; fileRef = 23BFBB752CBDBB9200F4C58D /* .swiftlint.yml */; };
+		23DB0FA32CAAB32200014A6C /* RogerVoiceNetwork in Frameworks */ = {isa = PBXBuildFile; productRef = 23DB0FA22CAAB32200014A6C /* RogerVoiceNetwork */; };
+		23E747D52CAEEE5F00EA541A /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 23E747D42CAEEE5F00EA541A /* README.md */; };
+		23EF94742CAD39800088D3EA /* RogerVoicePersistency in Frameworks */ = {isa = PBXBuildFile; productRef = 23EF94732CAD39800088D3EA /* RogerVoicePersistency */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		23EB2A6D2CAAA93E00F7A241 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 23EB2A4E2CAAA93B00F7A241 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 23EB2A552CAAA93B00F7A241;
+			remoteInfo = RogerVoiceTest;
+		};
+		23EB2A772CAAA93E00F7A241 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 23EB2A4E2CAAA93B00F7A241 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 23EB2A552CAAA93B00F7A241;
+			remoteInfo = RogerVoiceTest;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		233A77F02CBE9F0C00630718 /* .swiftformat */ = {isa = PBXFileReference; lastKnownFileType = text; path = .swiftformat; sourceTree = "<group>"; };
+		23BFBB742CBDBB9200F4C58D /* .periphery.yaml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = .periphery.yaml; sourceTree = "<group>"; };
+		23BFBB752CBDBB9200F4C58D /* .swiftlint.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = .swiftlint.yml; sourceTree = "<group>"; };
+		23DB0F9D2CAAAEF100014A6C /* RogerVoiceNetwork */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RogerVoiceNetwork; sourceTree = "<group>"; };
+		23DB0FC12CAAB3B100014A6C /* RogerVoiceFoundation */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RogerVoiceFoundation; sourceTree = "<group>"; };
+		23E747D42CAEEE5F00EA541A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		23EB2A562CAAA93B00F7A241 /* RogerVoiceTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RogerVoiceTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		23EB2A6C2CAAA93E00F7A241 /* RogerVoiceTestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RogerVoiceTestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		23EB2A762CAAA93E00F7A241 /* RogerVoiceTestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RogerVoiceTestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		23EF94722CAD388E0088D3EA /* RogerVoicePersistency */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RogerVoicePersistency; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		23EB2A7E2CAAA93E00F7A241 /* Exceptions for "RogerVoiceTest" folder in "RogerVoiceTest" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 23EB2A552CAAA93B00F7A241 /* RogerVoiceTest */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		23EB2A582CAAA93B00F7A241 /* RogerVoiceTest */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				23EB2A7E2CAAA93E00F7A241 /* Exceptions for "RogerVoiceTest" folder in "RogerVoiceTest" target */,
+			);
+			path = RogerVoiceTest;
+			sourceTree = "<group>";
+		};
+		23EB2A6F2CAAA93E00F7A241 /* RogerVoiceTestTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RogerVoiceTestTests;
+			sourceTree = "<group>";
+		};
+		23EB2A792CAAA93E00F7A241 /* RogerVoiceTestUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RogerVoiceTestUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		23EB2A532CAAA93B00F7A241 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				230DF0662CAB3507007F5961 /* RogerVoiceFoundation in Frameworks */,
+				23EF94742CAD39800088D3EA /* RogerVoicePersistency in Frameworks */,
+				23DB0FA32CAAB32200014A6C /* RogerVoiceNetwork in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23EB2A692CAAA93E00F7A241 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23EB2A732CAAA93E00F7A241 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		23DB0F9E2CAAAEF100014A6C /* Package */ = {
+			isa = PBXGroup;
+			children = (
+				23EF94722CAD388E0088D3EA /* RogerVoicePersistency */,
+				23DB0FC12CAAB3B100014A6C /* RogerVoiceFoundation */,
+				23DB0F9D2CAAAEF100014A6C /* RogerVoiceNetwork */,
+			);
+			path = Package;
+			sourceTree = "<group>";
+		};
+		23DB0FA12CAAB32200014A6C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		23EB2A4D2CAAA93B00F7A241 = {
+			isa = PBXGroup;
+			children = (
+				233A77F02CBE9F0C00630718 /* .swiftformat */,
+				23BFBB742CBDBB9200F4C58D /* .periphery.yaml */,
+				23BFBB752CBDBB9200F4C58D /* .swiftlint.yml */,
+				23E747D42CAEEE5F00EA541A /* README.md */,
+				23DB0F9E2CAAAEF100014A6C /* Package */,
+				23EB2A582CAAA93B00F7A241 /* RogerVoiceTest */,
+				23EB2A6F2CAAA93E00F7A241 /* RogerVoiceTestTests */,
+				23EB2A792CAAA93E00F7A241 /* RogerVoiceTestUITests */,
+				23DB0FA12CAAB32200014A6C /* Frameworks */,
+				23EB2A572CAAA93B00F7A241 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		23EB2A572CAAA93B00F7A241 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				23EB2A562CAAA93B00F7A241 /* RogerVoiceTest.app */,
+				23EB2A6C2CAAA93E00F7A241 /* RogerVoiceTestTests.xctest */,
+				23EB2A762CAAA93E00F7A241 /* RogerVoiceTestUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		23EB2A552CAAA93B00F7A241 /* RogerVoiceTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23EB2A7F2CAAA93E00F7A241 /* Build configuration list for PBXNativeTarget "RogerVoiceTest" */;
+			buildPhases = (
+				23EB2A522CAAA93B00F7A241 /* Sources */,
+				23EB2A532CAAA93B00F7A241 /* Frameworks */,
+				23EB2A542CAAA93B00F7A241 /* Resources */,
+				233A77EF2CBE9DEB00630718 /* SwiftFormat */,
+				23BFBB732CBDB7D300F4C58D /* SwiftLint */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				23EB2A582CAAA93B00F7A241 /* RogerVoiceTest */,
+			);
+			name = RogerVoiceTest;
+			packageProductDependencies = (
+				23DB0FA22CAAB32200014A6C /* RogerVoiceNetwork */,
+				230DF0652CAB3507007F5961 /* RogerVoiceFoundation */,
+				23EF94732CAD39800088D3EA /* RogerVoicePersistency */,
+			);
+			productName = RogerVoiceTest;
+			productReference = 23EB2A562CAAA93B00F7A241 /* RogerVoiceTest.app */;
+			productType = "com.apple.product-type.application";
+		};
+		23EB2A6B2CAAA93E00F7A241 /* RogerVoiceTestTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23EB2A842CAAA93E00F7A241 /* Build configuration list for PBXNativeTarget "RogerVoiceTestTests" */;
+			buildPhases = (
+				23EB2A682CAAA93E00F7A241 /* Sources */,
+				23EB2A692CAAA93E00F7A241 /* Frameworks */,
+				23EB2A6A2CAAA93E00F7A241 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				23EB2A6E2CAAA93E00F7A241 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				23EB2A6F2CAAA93E00F7A241 /* RogerVoiceTestTests */,
+			);
+			name = RogerVoiceTestTests;
+			packageProductDependencies = (
+			);
+			productName = RogerVoiceTestTests;
+			productReference = 23EB2A6C2CAAA93E00F7A241 /* RogerVoiceTestTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		23EB2A752CAAA93E00F7A241 /* RogerVoiceTestUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23EB2A872CAAA93E00F7A241 /* Build configuration list for PBXNativeTarget "RogerVoiceTestUITests" */;
+			buildPhases = (
+				23EB2A722CAAA93E00F7A241 /* Sources */,
+				23EB2A732CAAA93E00F7A241 /* Frameworks */,
+				23EB2A742CAAA93E00F7A241 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				23EB2A782CAAA93E00F7A241 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				23EB2A792CAAA93E00F7A241 /* RogerVoiceTestUITests */,
+			);
+			name = RogerVoiceTestUITests;
+			packageProductDependencies = (
+			);
+			productName = RogerVoiceTestUITests;
+			productReference = 23EB2A762CAAA93E00F7A241 /* RogerVoiceTestUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		23EB2A4E2CAAA93B00F7A241 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					23BFBB6E2CBD9B5500F4C58D = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					23EB2A552CAAA93B00F7A241 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					23EB2A6B2CAAA93E00F7A241 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 23EB2A552CAAA93B00F7A241;
+					};
+					23EB2A752CAAA93E00F7A241 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = 23EB2A552CAAA93B00F7A241;
+					};
+				};
+			};
+			buildConfigurationList = 23EB2A512CAAA93B00F7A241 /* Build configuration list for PBXProject "RogerVoiceTest" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				fr,
+			);
+			mainGroup = 23EB2A4D2CAAA93B00F7A241;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 23EB2A572CAAA93B00F7A241 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				23EB2A552CAAA93B00F7A241 /* RogerVoiceTest */,
+				23EB2A6B2CAAA93E00F7A241 /* RogerVoiceTestTests */,
+				23EB2A752CAAA93E00F7A241 /* RogerVoiceTestUITests */,
+				23BFBB6E2CBD9B5500F4C58D /* Periphery */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		23EB2A542CAAA93B00F7A241 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23BFBB762CBDBB9200F4C58D /* .periphery.yaml in Resources */,
+				23BFBB772CBDBB9200F4C58D /* .swiftlint.yml in Resources */,
+				233A77F12CBE9F0C00630718 /* .swiftformat in Resources */,
+				23E747D52CAEEE5F00EA541A /* README.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23EB2A6A2CAAA93E00F7A241 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23EB2A742CAAA93E00F7A241 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		233A77EF2CBE9DEB00630718 /* SwiftFormat */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = SwiftFormat;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if [[ \"$(uname -m)\" == arm64 ]]; then\n    export PATH=\"/opt/homebrew/bin:$PATH\"\nfi\n\nif which swiftformat > /dev/null; then\n  swiftformat . --swiftversion 5.9\nelse\n  echo \"warning: SwiftFormat not installed, download from https://github.com/nicklockwood/SwiftFormat\"\nfi\n";
+		};
+		23BFBB722CBD9B8700F4C58D /* Periphery */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = Periphery;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if which periphery >/dev/null; then\n    periphery scan --project RogerVoiceTest.xcodeproj --schemes RogerVoiceTest --targets RogerVoiceTest --format xcode\nelse\n    echo \"warning: Periphery not installed, skipping unused code detection.\"\nfi\n";
+		};
+		23BFBB732CBDB7D300F4C58D /* SwiftLint */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = SwiftLint;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\nexport PATH=\"$PATH:/opt/homebrew/bin\"\nif which swiftlint >/dev/null; then\n  swiftlint\nelse\n  echo \"warning: SwiftLint not installed, download from https://github.com/realm/SwiftLint\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		23EB2A522CAAA93B00F7A241 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23EB2A682CAAA93E00F7A241 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23EB2A722CAAA93E00F7A241 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		23EB2A6E2CAAA93E00F7A241 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 23EB2A552CAAA93B00F7A241 /* RogerVoiceTest */;
+			targetProxy = 23EB2A6D2CAAA93E00F7A241 /* PBXContainerItemProxy */;
+		};
+		23EB2A782CAAA93E00F7A241 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 23EB2A552CAAA93B00F7A241 /* RogerVoiceTest */;
+			targetProxy = 23EB2A772CAAA93E00F7A241 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		23BFBB6F2CBD9B5500F4C58D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = BNPQ443L58;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		23BFBB702CBD9B5500F4C58D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = BNPQ443L58;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		23EB2A802CAAA93E00F7A241 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BNPQ443L58;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RogerVoiceTest/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gm.app.RogerVoiceTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		23EB2A812CAAA93E00F7A241 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BNPQ443L58;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RogerVoiceTest/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gm.app.RogerVoiceTest;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		23EB2A822CAAA93E00F7A241 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 23EB2A582CAAA93B00F7A241 /* RogerVoiceTest */;
+			baseConfigurationReferenceRelativePath = Configuration/RogerVoice_Debug.xcconfig;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		23EB2A832CAAA93E00F7A241 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReferenceAnchor = 23EB2A582CAAA93B00F7A241 /* RogerVoiceTest */;
+			baseConfigurationReferenceRelativePath = Configuration/RogerVoice_Release.xcconfig;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		23EB2A852CAAA93E00F7A241 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BNPQ443L58;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gm.app.RogerVoiceTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RogerVoiceTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RogerVoiceTest";
+			};
+			name = Debug;
+		};
+		23EB2A862CAAA93E00F7A241 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BNPQ443L58;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gm.app.RogerVoiceTestTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RogerVoiceTest.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RogerVoiceTest";
+			};
+			name = Release;
+		};
+		23EB2A882CAAA93E00F7A241 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BNPQ443L58;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gm.app.RogerVoiceTestUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RogerVoiceTest;
+			};
+			name = Debug;
+		};
+		23EB2A892CAAA93E00F7A241 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BNPQ443L58;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gm.app.RogerVoiceTestUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RogerVoiceTest;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		23BFBB712CBD9B5500F4C58D /* Build configuration list for PBXAggregateTarget "Periphery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23BFBB6F2CBD9B5500F4C58D /* Debug */,
+				23BFBB702CBD9B5500F4C58D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23EB2A512CAAA93B00F7A241 /* Build configuration list for PBXProject "RogerVoiceTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23EB2A822CAAA93E00F7A241 /* Debug */,
+				23EB2A832CAAA93E00F7A241 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23EB2A7F2CAAA93E00F7A241 /* Build configuration list for PBXNativeTarget "RogerVoiceTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23EB2A802CAAA93E00F7A241 /* Debug */,
+				23EB2A812CAAA93E00F7A241 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23EB2A842CAAA93E00F7A241 /* Build configuration list for PBXNativeTarget "RogerVoiceTestTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23EB2A852CAAA93E00F7A241 /* Debug */,
+				23EB2A862CAAA93E00F7A241 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23EB2A872CAAA93E00F7A241 /* Build configuration list for PBXNativeTarget "RogerVoiceTestUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23EB2A882CAAA93E00F7A241 /* Debug */,
+				23EB2A892CAAA93E00F7A241 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		230DF0652CAB3507007F5961 /* RogerVoiceFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RogerVoiceFoundation;
+		};
+		23DB0FA22CAAB32200014A6C /* RogerVoiceNetwork */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RogerVoiceNetwork;
+		};
+		23EF94732CAD39800088D3EA /* RogerVoicePersistency */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RogerVoicePersistency;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 23EB2A4E2CAAA93B00F7A241 /* Project object */;
+}

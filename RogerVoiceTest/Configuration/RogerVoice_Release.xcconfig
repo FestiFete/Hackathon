@@ -1,0 +1,14 @@
+//
+//  RogerVoice_Release.xcconfig
+//  RogerVoiceTest
+//
+//  Created by Guillaume Mirambeau on 30/09/2024.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+NAVITIA_API_HOST_NAME = api.navitia.io
+
+ROGERVOICE_BUNDLE_IDENTIFIER = com.gm.app.RogerVoiceTest.release
+ROGERVOICE_API_ACCESS_KEY = 9b9e0b4f-14aa-406a-860c-4be63c76055f
