@@ -1,98 +1,115 @@
-# README - RogerVoice test #
+# RogerVoice iOS Test Application
 
-This README will provide you explanations on the project, its architecture and my choices
-
-With this test you do have a representation of how I would hanlde a project if I had to start from scratch.
-
-Keep in mind that I tried to the direction you are taking based on discussion with Francois-Xavier (architecture, mixing UIKit & SwiftUI, ...) where I did had personnal touch.
-
+A production-ready iOS application demonstrating Clean Architecture principles, MVVM pattern, and the Coordinator pattern. This project showcases a modern iOS development approach with a hybrid UIKit and SwiftUI interface for public transportation search.
 
 ## Table of Contents
-1. [Setup](#Setup)
-2. [Screens](#Screens)
-3. [Architecture](#Architecture)
-4. [Packages](#Packages)
-5. [Choices](#Choices)
-6. [Other](#Other)
 
-____________
+- [Overview](#overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Requirements](#requirements)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [Architecture](#architecture)
+- [Documentation](#documentation)
 
-## Setup
+## Overview
 
-- XCode 16
-- iOS 18
-- UIKit & SwiftUI
+This application allows users to search for public transportation places, view available lines, and check departure timetables. Built with Clean Architecture, MVVM, and the Coordinator pattern.
 
-____________
+## Features
 
-## Screens
-- Places (UIKit)
-- Lines (SwiftUI enmbed in an hosting controller)
-- Timetable (Swiftui)
+- Places search with favorites management
+- Line discovery for transportation routes
+- Real-time timetable viewing
+- Hybrid UIKit and SwiftUI implementation
+- Local persistence with UserDefaults
+- Custom design system
+- French and English localization
 
-____________
+## Tech Stack
+
+- **Language**: Swift 5.9+
+- **iOS**: 18.0+
+- **Xcode**: 16.0+
+- **Patterns**: Clean Architecture, MVVM, Coordinator
+- **Reactive**: Combine (UIKit), Observable (SwiftUI)
+- **Packages**: RogerVoiceNetwork, RogerVoicePersistency, RogerVoiceFoundation
+
+## Requirements
+
+- macOS 14.0+
+- Xcode 16.0+
+- iOS 18.0+ device or simulator
+- Navitia API credentials
+
+## Getting Started
+
+### Clone and Open
+
+```bash
+git clone https://github.com/FestiFete/Hackathon.git
+cd Hackathon
+open RogerVoiceTest.xcodeproj
+```
+
+### Configure API Keys
+
+Add these to your Build Settings (User-Defined):
+- `NAVITIA_API_HOST_NAME`: API host URL
+- `ROGERVOICE_API_ACCESS_KEY`: Your API token
+
+### Build and Run
+
+1. Select iOS 18+ simulator or device
+2. Press Cmd + R
+3. App launches to Places search screen
+
+See [docs/getting-started.md](docs/getting-started.md) for detailed setup.
+
+## Project Structure
+
+```
+RogerVoiceTest/
+├── CleanArchitecture/      # Feature modules
+│   ├── Common/             # Shared domain & infrastructure
+│   ├── Places/             # Places search feature
+│   ├── Lines/              # Lines display feature
+│   └── Timetable/          # Departures feature
+├── Navigation/             # Coordinators
+├── Common/                 # Shared UI components
+└── Configuration/          # App config
+
+Package/
+├── RogerVoiceNetwork/      # Network layer
+├── RogerVoicePersistency/  # Local storage
+└── RogerVoiceFoundation/   # Utilities
+```
 
 ## Architecture
-- MVVM
-- Clean Architecture
-- Coordinator
-- S.O.L.I.D principle
-- Micro Services
 
-____________
+Three-layer Clean Architecture:
 
-## Packages
+**Domain**: Entities, Use Cases, Repository protocols
+**Infrastructure**: DTOs, Mappers, Repositories, Data Sources
+**Presentation**: ViewModels, Views, Coordinators
 
-### RogerVoiceNetwork
-Allow us the simply make API calls for different domains with each there specificities
+See [docs/architecture.md](docs/architecture.md) for details.
 
-### RogerVoiceFoundation
-Contains or toolbox (helper, extension, formatter, logger, ...)
+## Documentation
 
+- [Getting Started](docs/getting-started.md) - Setup guide
+- [Architecture](docs/architecture.md) - System design
+- [Modules](docs/modules.md) - Components guide
+- [Data Model](docs/data-model.md) - Entities and flow
+- [API](docs/api.md) - API integration
+- [Dependencies](docs/dependencies.md) - Libraries
+- [Workflows](docs/workflows.md) - Usage patterns
 
-### RogerVoicePersistency
-Handle the persistency (Read, Write, Edit) in UserDefaults for any object since it has a generic approach 
+## License
 
-____________
+Apache License 2.0 - see [LICENSE](LICENSE)
 
-## Choices
+## Author
 
-- UI configured programmatically (no Storyboards or XIB) for performances purpose
-- 3 screen instead of 2 for UX purpose I preferred to be closer to a production behaviour 
-
-____________
-
-## Other
-
-### Unit tests
-Only on persistency package which was the most critical
-
-### Design system
-For UIKit and SwiftUI in 2 different object to make it easier to drop when migrating to fully to SwiftUI
-
-### Localization
-
-### Combine
-For reactive programming in UIKit controller
-
-### Observable
-For reacrive programming in SwiftUI views
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
-test
+Guillaume Mirambeau - Technical demonstration project
